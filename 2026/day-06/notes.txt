@@ -1,0 +1,10 @@
+Line 1: learning Linus file operation
+Line 2: Practicing output redirection
+Line 3: Learning the tee command
+Line 4: Reading files using cat
+Line 5: Reading first lines using head
+Line 6: Reading last lines using tail
+Line 7: Understanding Linux file management
+Line 8: Working with configuration files
+Line 9: Practicing DevOps fundamentals
+Line 10: Day 06 Linux practic

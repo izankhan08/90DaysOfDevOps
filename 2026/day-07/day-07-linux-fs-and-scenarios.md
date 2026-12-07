@@ -1,5 +1,4 @@
-# Day 07 ΓÇô Linux File System Hierarchy & Scenario-Based Practice
-
+# Day 07 - Linux File System Hierarchy & Scenario-Based Practice
 ## Objective
 
 Understand the Linux file system hierarchy and develop practical troubleshooting skills through real-world DevOps scenarios.

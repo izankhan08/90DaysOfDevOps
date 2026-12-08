@@ -1,0 +1,5 @@
+::1 - - [08/Dec/2026:13:24:34 +0000] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.21.0" "-"
+REDACTED_IP - - [08/Dec/2026:13:31:13 +0000] "GET / HTTP/1.1" 200 896 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/REDACTED_IP Safari/537.36 Edg/REDACTED_IP" "-"
+REDACTED_IP - - [08/Dec/2026:13:31:14 +0000] "GET /favicon.ico HTTP/1.1" 404 3464 "http://REDACTED_IP/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/REDACTED_IP Safari/537.36 Edg/REDACTED_IP" "-"
+REDACTED_IP - - [08/Dec/2026:13:32:35 +0000] "GET /robots.txt HTTP/1.1" 404 3464 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36" "-"
+REDACTED_IP - - [08/Dec/2026:13:32:39 +0000] "GET / HTTP/1.1" 200 896 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36" "-"

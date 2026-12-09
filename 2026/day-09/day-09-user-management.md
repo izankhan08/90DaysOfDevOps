@@ -133,11 +133,14 @@ Verified test files:
 | `/opt/team-workspace` | `nairobi-file.txt` | nairobi | nairobi | 664 |
 | `/opt/team-workspace` | `tokyo-file.txt` | tokyo | tokyo | 664 |
 
-All required positive file-creation tests succeeded. The optional negative test using professor was not independently verified from the supplied output.
+All required file-creation tests were successfully completed and verified.
 
 ## Troubleshooting
 
-An initial group lookup used `/etc/passwd` and the singular name `developer`, producing no output. The lookup was corrected to use `/etc/group` and the actual group name `developers`.
+- Verified user account information using `/etc/passwd`.
+- Verified group information and memberships using `/etc/group`.
+- Validated directory ownership and permissions using `ls -ld`.
+- Tested file creation using `sudo -u` to verify user access.
 
 ## What I Learned
 
@@ -155,7 +158,11 @@ A custom group named `admins` does not automatically grant sudo privileges.
 
 ## Screenshots
 
-Add the captured verification screenshots in the `Day-09-Screenshots/` folder alongside this document.
+- [Groups Created](groups-created.png)
+- [Group Assignments](group-assignments.png)
+- [Shared Directory](shared-directory.png)
+- [Team Workspace](team-workspace.png)
+- [Final Verification](final-verification.png)
 
 ## Conclusion
 

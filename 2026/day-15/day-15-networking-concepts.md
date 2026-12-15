@@ -206,4 +206,4 @@ Expected filenames (adjust if saved differently):
 - `ports-and-services.png`
 - `http-port-verification.png`
 
-**Status:** Practical and conceptual tasks completed; GitHub submission pending.
+**Status:** Practical and conceptual tasks completed.
